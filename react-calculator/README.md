@@ -1,16 +1,48 @@
-# React + Vite
+# React Calculator
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A simple and responsive calculator built with React and JavaScript.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Addition, subtraction, multiplication, and division
+- Clear calculator display
+- Division by zero handling
+- Responsive design
+- Interactive buttons
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Vite
 
-## Expanding the Oxlint configuration
+## Concepts Demonstrated
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React Components
+- State Management (`useState`)
+- Event Handling (`onClick`)
+- JavaScript Functions
+- Conditional Logic (`if / else`)
+- Array Methods (`map`)
+- Dynamic Rendering
+- CSS Grid
+- Responsive Design
+
+## Installation
+
+```bash
+git clone https://github.com/firasharon6-maker/react-calculator.git
+cd react-calculator
+npm install
+npm run dev
+```
+
+## Project Goal
+
+This project demonstrates fundamental JavaScript and React skills through a practical calculator application.
+
+## Author
+
+Firas Haron — Junior
